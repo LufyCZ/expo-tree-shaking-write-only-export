@@ -1,0 +1,16 @@
+{
+  "name": "expo-tree-shaking-write-only-export",
+  "version": "1.0.0",
+  "main": "index.js",
+  "dependencies": {
+    "expo": "~58.1.5",
+    "react": "19.3.0",
+    "react-native": "0.88.2"
+  },
+  "scripts": {
+    "export": "expo export --platform ios --platform android --no-minify --no-bytecode --clear",
+    "ios:release": "expo run:ios --configuration Release",
+    "android:release": "expo run:android --variant release"
+  },
+  "private": true
+}

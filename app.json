@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "repro",
+    "slug": "repro",
+    "ios": {
+      "bundleIdentifier": "com.example.repro"
+    },
+    "android": {
+      "package": "com.example.repro"
+    }
+  }
+}
